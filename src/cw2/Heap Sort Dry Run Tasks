@@ -1,0 +1,71 @@
+Heap Sort Dry Run Tasks:-
+
+Task 1)
+Array = {4, 10, 3, 5, 1}
+Binary Tree:
+    4
+   / \
+  10  3
+ / \
+5   1
+
+Task 2)
+Array = {4, 10, 3, 5, 1}
+1. Binary Tree:
+    4
+   / \
+  10  3
+ / \
+5   1
+2. Max Heap:
+    10
+   / \
+  5   3
+ / \
+4   1
+3. Final Array = {10, 5, 3, 4, 1}
+
+Task 3)
+Max Heap = {10, 5, 3, 4, 1}
+1. After Swap:
+    1
+   / \
+  5   3
+ / 
+4   10
+2. Swapped Array = {1, 5, 3, 4, 10}
+3. After Heapify:
+    5
+   / \
+  4   3
+ / 
+1  10
+4. Final Array = {5, 4, 3, 1, 10}
+
+Task 4)
+Array = {12, 11, 13, 5, 6, 7}
+1. Max Heap:
+    13
+   /  \
+  11  12
+ / \   \
+5   6   7
+2. First Swap:
+    7
+   / \
+  11  12
+ / \    __
+5   6  |13|
+3. Heapify:
+    12
+   / \
+  11  7
+ / \    __
+5   6  |13|
+4. Second Swap:
+    6
+   / \
+  11  7
+ / \__    __
+5  |12|  |13|
+Final Sorted Array = {5, 6, 7, 11, 12, 13}
